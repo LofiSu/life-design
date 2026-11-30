@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Life Design · 人生设计</title>
+  <desc id="desc">One starting point branching into three five-year Odyssey Plans.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF7F0"/>
+      <stop offset="1" stop-color="#F3ECE0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2CC8F" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F2CC8F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#3D405B" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+  <rect x="640" width="640" height="420" rx="24" fill="url(#dots)"/>
+
+  <!-- Text block -->
+  <g font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+    <text x="72" y="96" font-size="16" letter-spacing="4" fill="#E07A5F" font-weight="700">AGENT SKILL · 中英双语</text>
+    <text x="70" y="168" font-size="62" font-weight="800" fill="#2B2A33">Life Design</text>
+    <text x="72" y="232" font-size="44" font-weight="700" fill="#3D405B" font-family="'Noto Serif CJK SC','Songti SC','SimSun',serif">人生设计</text>
+    <text x="72" y="286" font-size="20" fill="#5C5B66">Design your next five years — three Odyssey Plans,</text>
+    <text x="72" y="314" font-size="20" fill="#5C5B66">one question at a time, tested with tiny prototypes.</text>
+    <text x="72" y="348" font-size="18" fill="#7A7884">一次一问 · 三种五年人生 · 低成本原型验证</text>
+  </g>
+
+  <!-- Illustration: start point branching into three paths -->
+  <g transform="translate(700 0)">
+    <!-- year grid -->
+    <g stroke="#3D405B" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 6">
+      <line x1="150" y1="60" x2="150" y2="360"/>
+      <line x1="245" y1="60" x2="245" y2="360"/>
+      <line x1="340" y1="60" x2="340" y2="360"/>
+      <line x1="435" y1="60" x2="435" y2="360"/>
+      <line x1="530" y1="60" x2="530" y2="360"/>
+    </g>
+    <g font-family="'Noto Sans CJK SC',Arial,sans-serif" font-size="12" fill="#3D405B" fill-opacity="0.45" text-anchor="middle">
+      <text x="150" y="384">Y1</text><text x="245" y="384">Y2</text><text x="340" y="384">Y3</text><text x="435" y="384">Y4</text><text x="530" y="384">Y5</text>
+    </g>
+
+    <circle cx="60" cy="210" r="70" fill="url(#glow)"/>
+
+    <!-- Plan A: current path -->
+    <path d="M60 210 C 160 200, 240 140, 340 128 S 480 104, 530 96" fill="none" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/>
+    <!-- Plan B: if the path disappears -->
+    <path d="M60 210 C 170 215, 250 230, 340 214 S 470 196, 530 204" fill="none" stroke="#81B29A" stroke-width="5" stroke-linecap="round"/>
+    <!-- Plan C: the wild card -->
+    <path d="M60 210 C 150 230, 210 320, 320 310 S 460 300, 530 316" fill="none" stroke="#3D405B" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- prototype markers -->
+    <g fill="#FBF7F0" stroke-width="3">
+      <circle cx="245" cy="152.4" r="7" stroke="#E07A5F"/>
+      <circle cx="245" cy="221.1" r="7" stroke="#81B29A"/>
+      <circle cx="245" cy="301.2" r="7" stroke="#3D405B"/>
+    </g>
+
+    <!-- start -->
+    <circle cx="60" cy="210" r="13" fill="#2B2A33"/>
+    <circle cx="60" cy="210" r="5" fill="#F2CC8F"/>
+    <text x="60" y="252" text-anchor="middle" font-family="'Noto Sans CJK SC',Arial,sans-serif" font-size="13" font-weight="700" fill="#2B2A33">NOW · 现在</text>
+
+    <!-- endpoints -->
+    <g>
+      <circle cx="530" cy="96" r="11" fill="#E07A5F"/>
+      <circle cx="530" cy="204" r="11" fill="#81B29A"/>
+      <circle cx="530" cy="316" r="11" fill="#3D405B"/>
+    </g>
+    <g font-family="'Noto Sans CJK SC',Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">
+      <text x="512" y="72" fill="#E07A5F">A · 当前路线</text>
+      <text x="512" y="180" fill="#5E9A80">B · 另一条路</text>
+      <text x="512" y="350" fill="#3D405B">C · 不考虑钱与评价</text>
+    </g>
+  </g>
+</svg>

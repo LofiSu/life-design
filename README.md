@@ -1,10 +1,64 @@
-# Life Design · 人生设计 Agent Skill
+<p align="center">
+  <img src="assets/banner.png" alt="Life Design · 人生设计 — three five-year Odyssey Plans, one question at a time" width="100%">
+</p>
 
-[简体中文](#简体中文) · [English](#english) · [MIT License](LICENSE)
+<h1 align="center">Life Design · 人生设计</h1>
+
+<p align="center">
+  <b>一次一问的人生设计访谈 · A one-question-at-a-time life design interview</b><br>
+  职业转型 · 三个五年奥德赛计划 · 低成本原型验证<br>
+  Career transitions · Three five-year Odyssey Plans · Low-cost prototypes
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-81B29A?style=flat-square"></a>
+  <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-SKILL.md-E07A5F?style=flat-square">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-ready-3D405B?style=flat-square">
+  <img alt="Bilingual" src="https://img.shields.io/badge/中文_%7C_English-bilingual-F2CC8F?style=flat-square">
+  <img alt="No API key" src="https://img.shields.io/badge/no_API_key-pure_Markdown-5C5B66?style=flat-square">
+  <a href="https://github.com/LofiSu/life-design/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LofiSu/life-design?style=flat-square&color=E07A5F"></a>
+</p>
+
+<p align="center">
+  <a href="#简体中文">简体中文</a> ·
+  <a href="#english">English</a> ·
+  <a href="#快速开始--quick-start">快速开始 Quick start</a> ·
+  <a href="#方法来源与引用--sources-and-citation">方法来源 Sources</a>
+</p>
+
+---
 
 **Life Design** 是一个 MIT 开源的中英双语 Codex Agent Skill。它把人生设计、职业转型和五年规划变成一次一问的访谈，帮助你构思三个奥德赛计划，用低成本实验验证自己想过怎样的生活。
 
 **Life Design** is an MIT-licensed, bilingual Codex Agent Skill for life design, career transitions, and five-year planning. It guides a one-question-at-a-time interview, develops three Odyssey Plans with you, and turns possibilities into low-cost experiments.
+
+## 亮点 · Highlights
+
+| | 中文 | English |
+| --- | --- | --- |
+| 💬 | **一次只问一个问题**，根据你的回答追问，不填问卷 | **One question per turn**, with follow-ups grounded in your answers |
+| 🧭 | **工作观 × 人生观**，找出真正想守住的价值 | **Workview × lifeview** to surface the values you want to protect |
+| 🔀 | **三个奥德赛计划**：当前路线、另一条路、不考虑钱与评价的人生 | **Three Odyssey Plans**: your current path, plan B, and the wild card |
+| 🧪 | **低成本原型**：一次访谈、一周体验或一件小作品 | **Low-cost prototypes**: a conversation, a week-long trial, or a small artifact |
+| 📄 | **个人人生设计蓝图**：中文 8,000–12,000 字 / 英文 4,000–6,000 词 | **Personal blueprint**: 4,000–6,000 words in English, 8,000–12,000 characters in Chinese |
+| 🔒 | **纯 Markdown 指令**，无独立服务、无需 API 密钥 | **Pure Markdown**, no separate service or API key |
+
+## 快速开始 · Quick start
+
+```sh
+# 当前项目 · this project
+git clone https://github.com/LofiSu/life-design.git .agents/skills/life-design
+
+# 或全局安装 · or for all projects
+git clone https://github.com/LofiSu/life-design.git ~/.agents/skills/life-design
+```
+
+然后在新的 Codex 对话中输入 · Then, in a new Codex chat:
+
+```text
+$life-design 我正在考虑转行，想比较三种五年生活。请用中文从第一个问题开始。
+$life-design I'm considering a career change and want to explore three five-year lives.
+```
 
 ## 简体中文
 
@@ -130,3 +184,9 @@ This independent project draws on Bill Burnett and Dave Evans's *Designing Your 
 引用本实现时，可写作 **LofiSu, Life Design · 人生设计, MIT-licensed Agent Skill**，并链接到[项目仓库](https://github.com/LofiSu/life-design)或你使用的具体提交。方法概念请引用上方原始资料。
 
 To cite this implementation, use **LofiSu, Life Design · 人生设计, MIT-licensed Agent Skill** and link to the [repository](https://github.com/LofiSu/life-design) or the commit you used. Cite the original resources above for the underlying method.
+
+---
+
+<p align="center">
+  如果这个 Skill 帮你想清楚了一点点，欢迎点个 ⭐ · If it helped you think a little clearer, a ⭐ is appreciated.
+</p>
